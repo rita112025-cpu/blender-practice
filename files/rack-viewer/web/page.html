@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:">
+<link rel="icon" href="data:,">
+<title>虛構機櫃 3D 展示</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<main class="layout">
+  <section class="stage" aria-label="3D 檢視">
+    <p class="notice">虛構示範，非工程交付</p>
+    <div class="viewport">
+      <canvas id="view" tabindex="0" role="application" aria-label="機櫃 3D 模型。拖曳旋轉，滾輪縮放；方向鍵旋轉，加號與減號縮放。"></canvas>
+      <p class="failure" id="failure" role="alert" hidden></p>
+    </div>
+    <div class="toolbar" role="group" aria-label="檢視控制">
+      <button type="button" id="door-front">打開前門</button>
+      <button type="button" id="door-rear">打開後門</button>
+      <button type="button" id="reset">重設視角</button>
+    </div>
+  </section>
+  <aside class="panel">
+    <header>
+      <h1>虛構機櫃</h1>
+      <p>寬 600 × 深 800 × 高 2000 mm。點選模型或清單中的設備，查看說明。</p>
+    </header>
+    <section class="devices" aria-labelledby="devices-title">
+      <h2 id="devices-title">設備清單</h2>
+      <div id="device-list"></div>
+    </section>
+    <section class="detail" id="detail" aria-live="polite" aria-label="設備說明"></section>
+  </aside>
+</main>
+<script>/*__SCRIPT__*/</script>
+</body>
+</html>
