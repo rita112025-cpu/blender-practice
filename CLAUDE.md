@@ -20,7 +20,7 @@ python .claude/skills/blender-core/scripts/run_in_blender.py --list
 
 ## 已安裝的 skill
 
-來源：https://github.com/EL4CTEO/blender-skills ，2.1.2 版，commit `04fbfe6f4e93a9c9df623144e4ba64e43645a58b`，MIT 授權。
+來源：https://github.com/EL4CTEO/blender-skills ，2.1.4 版，commit `b41afe28b202d88502666979493aaf093e3fccef`，MIT 授權。
 
 - `blender-core`
 - `blender-hardsurface-modeling`
