@@ -27,4 +27,12 @@ python .claude/skills/blender-core/scripts/run_in_blender.py --list
 - `blender-export-pipelines`
 - `blender-asset-qa`
 
-skill 文件提到的其他 `blender-*` skill 都沒有安裝。未經使用者同意，不安裝也不更新。
+來源：https://github.com/arjun988/blender-skills ，2.2.0 版，commit `7867ac6d76b274f6b7fce65d53d996e4aed3ef2c`，MIT 授權（各資料夾內的 `LICENSE`）。
+
+- `materials`
+- `uv-workflow`
+- `lighting`
+
+這 3 個的 `SKILL.md` 已修改：原本的 MCP 段落改成用 `run_in_blender.py` 背景執行。更新時不可直接覆蓋，要重新套用這項修改。
+
+skill 文件提到的其他 skill（包括其他 `blender-*`）都沒有安裝。未經使用者同意，不安裝也不更新。
